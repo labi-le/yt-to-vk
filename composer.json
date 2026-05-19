@@ -13,7 +13,7 @@
 
     "require": {
         "labile/astaroth-core": "dev-main",
-        "doctrine/orm": "^2.9",
+        "doctrine/orm": "^3.6",
         "symfony/cache": "^8.0",
         "norkunas/youtube-dl-php": "dev-master"
     },
